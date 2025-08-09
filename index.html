@@ -1,0 +1,92 @@
+
+<!-- --------------------------- -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>User Details Form</title>
+</head>
+<body>
+    <form action="" method="post" class="form-container">
+        <h2>Get to Know You Form</h2>
+
+        <!-- Name Field -->
+        <div class="form-group">
+            <label for="name">Name:
+              <span class="required-star">*</span>
+            </label>
+            <input type="text" id="name" name="name" required aria-required="true">
+        </div>
+
+        <!-- Email Field -->
+        <div class="form-group">
+            <label for="email">Email:
+              <span class="required-star">*</span>
+            </label>
+            <input type="email" id="email" name="email" required aria-required="true"> <!-- Fixed duplicate ID/name -->
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-group">
+            <label for="password">Password:
+              <span class="required-star">*</span>
+            </label>
+            <input type="password" id="password" name="password" required aria-required="true">
+        </div>
+
+        <!-- Phone Number -->
+        <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" 
+                   pattern="[0-9]{10}" 
+                   title="10-digit phone number" 
+                   required> <!-- Proper phone validation -->
+        </div>
+
+        <!-- Department Select -->
+        <div class="form-group">
+            <label for="department">Department:
+              <span class="required-star">*</span>
+            </label>
+            <select id="department" name="department">
+                <option value="" selected disabled hidden>Select department</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+                <option value="AIDS">AIDS</option> <!-- Fixed duplicate values -->
+                <option value="IT">IT</option>
+            </select>
+        </div>
+
+        <!-- Role Field -->
+        <div class="form-group">
+            <label for="role">Role:
+              <span class="required-star">*</span>
+            </label>
+            <input type="text" id="role" name="role" required>
+        </div>
+
+        <!-- Gender Selection -->
+        <fieldset class="form-group gender-group">
+            <legend>Gender:
+              <span class="required-star">*</span>
+            </legend>
+            <label for="male">
+                <input type="radio" id="male" name="gender" value="Male"> Male
+            </label>
+            <label for="female">
+                <input type="radio" id="female" name="gender" value="Female"> Female
+            </label>
+            <label for="other">
+                <input type="radio" id="other" name="gender" value="Other"> Other
+            </label>
+        </fieldset>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+

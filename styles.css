@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&display=swap");
+
+
+/* ------------- */
+
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&display=swap");
+
+body {
+  background-color: #0d1117;
+  font-family: "Lexend Giga", sans-serif;
+  color: #c9d1d9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  text-transform: uppercase;
+}
+
+/* .form-container {
+  padding: 2rem;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+} */
+
+/* form h2{
+  text-decoration: underline;
+  text-decoration-thickness: 10px;
+  text-decoration-color: #db3633;
+} */
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.0rem;
+  font-weight: 500;
+  font-style: ;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select {
+  width: 94%; 
+  padding: 0.5rem;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  font-family:"Lexend Giga", sans-serif;
+  color: #c9d1d9;
+  font-size: 0.9rem;
+  transition: border-color 0.3s ease;
+}
+#department {
+  width : 100%;
+}
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #58a6ff;
+  box-shadow: 0 0 4px rgba(88, 166, 255, 0.3);
+}
+
+.gender-group {
+  border: none;
+  padding: 0;
+}
+
+.gender-group legend {
+  margin-bottom: 0.5rem;
+}
+
+.gender-group label {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 1.5rem;
+}
+
+button {
+  width: 100%;
+  background-color: #0a4f18;
+  color: white;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+    font-family:"Lexend Giga", sans-serif;
+text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #073610;
+}
+
+.required-star {
+    color: #921717;
+    margin-left: 3px;
+}
